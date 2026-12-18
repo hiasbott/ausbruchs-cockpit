@@ -3,7 +3,7 @@
 declare(strict_types=1);
 date_default_timezone_set('Europe/Berlin');
 const APP_DIR = __DIR__;
-const APP_VERSION = '2.0.1';
+const APP_VERSION = '2.0.2';
 
 const ROLES = ['admin' => 'Administration', 'koordination' => 'Koordination', 'wohnbereich' => 'Wohnbereich',
     'arzt' => 'Arzt/Ärztin', 'ga' => 'Gesundheitsamt'];
@@ -273,7 +273,7 @@ function fmt($v): string
 /** beschreibt die Änderungen für das Tagebuch */
 function diff_text(string $typ, array $old, array $new): array
 {
-    $L = ['person' => ['status' => 'Status', 'fall' => 'Fallstatus', 'aktiv' => 'aktuell auffällig', 'arzt' => 'Arzt', 'attest' => 'Attest Skabiesfreiheit',
+    $L = ['person' => ['status' => 'Status', 'fall' => 'Fallstatus', 'aktiv' => 'aktuell auffällig', 'arzt' => 'Arzt', 'attest' => 'Attest Skabiesfreiheit', 'attestFrist' => 'Attest fällig bis',
         'bemerkung' => 'Bemerkung', 'bereich' => 'Bereich', 'zimmer' => 'Zimmer', 'rolle' => 'Rolle', 'vorname' => 'Initialen', 'nachmeldung' => 'Nachmeldung GA',
         'inFallliste' => 'ans GA gemeldet', 'kp' => 'Kontaktperson', 'symptome' => 'Symptombeginn', 'diagnose' => 'Diagnose', 'letzterKontakt' => 'letzter Kontakt', 'kpVon' => 'Kontaktperson von'],
         'massnahme' => ['text' => 'Text', 'wer' => 'Verantwortlich', 'frist' => 'Frist', 'prio' => 'Priorität', 'status' => 'Status', 'notiz' => 'Notiz'],
