@@ -1,0 +1,15 @@
+# Nur der neutrale Code wird versioniert (keine Instanzen, keine Kundendaten)
+/*
+!/.gitignore
+!/app/
+!/public/
+
+# Zugangsdaten, Datenbanken, Sicherungen, kundenspezifische Vorlagen
+/app/config.php
+/app/backup/*
+!/app/backup/default.htaccess
+*.sqlite
+*.db
+/app/seed.json
+/public/assets/ga-vorlage.xlsx
+/public/assets/kunde-logo*
